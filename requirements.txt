@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+statsmodels
+tensorflow
+keras
+prophet
+nltk
+spacy
+wordcloud
+jupyter

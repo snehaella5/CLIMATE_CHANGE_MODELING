@@ -1,0 +1,5 @@
+
+Notes:
+- The prophet_30yr_projection.csv is a statistical projection (data-driven) not a climate model (physical).
+- For scientific comparison, consider downloading IPCC AR6 scenarios (SSP2-4.5 etc.) or CMIP6 model outputs and compare projected global mean temp trajectories (absolute or anomalies).
+- Be careful: climate models often report anomalies relative to a baseline (e.g., 1850-1900). Align baselines before comparison.

@@ -1,0 +1,6 @@
+
+Scenario Analysis Notes:
+- CO2 scenarios here are simplistic (constant annual ppm growth rates). For proper climate scenario comparison, use scenario-specific CO2 pathways (e.g., SSP2-4.5, SSP5-8.5) from CMIP6 datasets.
+- Statistical models (SARIMAX, Prophet, linear regression) project based on historical relationships between CO2 and temperature. They do NOT encode physical Earth system feedbacks explicitly.
+- For long-term (decadal to century) projections, prefer using ensemble climate model outputs (CMIP6) and align baselines (e.g., anomaly relative to 1850-1900).
+- Use these statistical projections for exploratory comparison and communication (what-if), not as substitutes for climate model scenario projections.
